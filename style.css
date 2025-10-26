@@ -1,0 +1,97 @@
+body{
+    font-family: "Gabarito", sans-serif;
+    background-color: #d7fff1;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.avatar img{
+    width: 100px;
+    border-radius: 100%;
+}
+
+.container{
+    width: 334px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 40px, 0;
+}
+
+header h1{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+header .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 15px;
+}
+
+.links a{
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    border: 2px solid;
+    border-radius: 40px;
+    padding: 10px;
+    background-color: #81fbbc;
+    -webkit-box-shadow: 6px 6px 0px 1px #000000; 
+    box-shadow: 6px 6px 0px 1px #000000;
+    background-repeat: no-repeat;
+    background-position: center left 15px;
+}
+
+.links a{
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.links a:hover{
+    transform: translate(-2px, -2px);
+    box-shadow: 10px 10px 0 0 black;
+    font-weight: 850;
+}
+
+.links a.web{
+    background-image: url(../assets/world.svg);
+    background-size: 22px;
+}
+
+.links a.Whatsapp{
+    background-image: url(../assets/whatsapp.svg);
+    background-size: 22px;
+}
+
+.links a.git{
+    background-image: url(../assets/code.svg);
+    background-size: 22px;
+}
+
+.links a.linkedin{
+    background-image: url(../assets/linkedin.svg);
+    background-size: 22px;
+}
+
+footer{
+    text-align: center;
+    padding: 80px 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
